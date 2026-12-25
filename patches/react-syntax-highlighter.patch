@@ -1,0 +1,12 @@
+diff --git a/dist/esm/light-async.js b/dist/esm/light-async.js
+index 89966d31d345d315c7ae2412ff8a9bd81c25452f..29791a0fcb40d16a8fa47e39d70280c203f14902 100644
+--- a/dist/esm/light-async.js
++++ b/dist/esm/light-async.js
+@@ -10,6 +10,7 @@ export default createAsyncLoadingHighlighter({
+     });
+   },
+   isLanguageRegistered: function isLanguageRegistered(instance, language) {
++    console.log(language);
+     return !!checkForListedLanguage(instance, language);
+   },
+   languageLoaders: languageLoaders,
